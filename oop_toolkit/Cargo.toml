@@ -1,0 +1,17 @@
+[package]
+name = "oop_toolkit"
+description = "Ergonomic object-oriented encapsulation, validation, inheritance, and trait delegation macros for Rust"
+readme = "../README.md"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+oop_toolkit_macros = { version = "0.1.0", path = "../oop_toolkit_macros" }
+
+[dev-dependencies]
+trybuild = "1.0"

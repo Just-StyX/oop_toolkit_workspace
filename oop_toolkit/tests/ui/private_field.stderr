@@ -1,0 +1,5 @@
+error[E0616]: field `code` of struct `Secret` is private
+ --> tests/ui/private_field.rs:8:15
+  |
+8 |     let _ = s.code; // Must fail: field `code` is private
+  |               ^^^^ private field

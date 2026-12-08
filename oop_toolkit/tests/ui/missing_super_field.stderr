@@ -1,0 +1,6 @@
+error: #[extends(...)] requires one field marked with #[super_field]
+ --> tests/ui/missing_super_field.rs:6:1
+  |
+6 | / #[class]
+7 | | pub struct BrokenChild { pub y: i32 } // Missing #[super_field]
+  | |_____________________________________^

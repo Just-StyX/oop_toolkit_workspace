@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["oop_toolkit", "oop_toolkit_macros"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com"
+homepage = "https://github.com"
+keywords = ["oop", "macros", "encapsulation", "inheritance", "getter-setter"]
+categories = ["development-tools::procedural-macro-helpers", "rust-patterns"]
+

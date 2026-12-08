@@ -1,0 +1,15 @@
+error[E0599]: no method named `set_id` found for struct `User` in the current scope
+ --> tests/ui/readonly_setter.rs:6:7
+  |
+3 | pub struct User { #[readonly] pub id: u64 }
+  | --------------- method `set_id` not found for this struct
+...
+6 |     u.set_id(2); // Must fail: no method named `set_id`
+  |       ^^^^^^
+  |
+help: there is a method `get_id` with a similar name, but with different arguments
+ --> tests/ui/readonly_setter.rs:2:1
+  |
+2 | #[class]
+  | ^^^^^^^^
+  = note: this error originates in the attribute macro `class` (in Nightly builds, run with -Z macro-backtrace for more info)
