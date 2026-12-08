@@ -7,7 +7,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com"
-homepage = "https://github.com"
+homepage = "https://github.com/Just-StyX/oop_toolkit_workspace"
 keywords = ["oop", "macros", "encapsulation", "inheritance", "getter-setter"]
 categories = ["development-tools::procedural-macro-helpers", "rust-patterns"]
 
